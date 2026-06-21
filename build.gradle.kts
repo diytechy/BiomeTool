@@ -7,7 +7,7 @@ import java.util.zip.ZipInputStream
 
 plugins {
     application
-    kotlin("jvm") version "2.3.0"
+    kotlin("jvm") version "2.4.0"
     id("org.openjfx.javafxplugin") version "0.1.0"
     id("com.gradleup.shadow") version "8.3.9"
 }
